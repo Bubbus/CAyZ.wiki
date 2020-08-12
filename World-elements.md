@@ -10,6 +10,8 @@
     * Borrow from STALKER anomalies and deploy them Metro style.  Perhaps allow probing via thrown items like in STALKER (stones, grenades...)
     * Weather may change turbulently and with exaggerated effect.  Rain may be irradiated, lightning may be... aggressive.
     * Horrible weather may increase anomaly or zombie activity.
+    * Zombie wind can be modelled, affects anyone who breathes it.  Telegraph as spooky wind, add effects, use zombie infection script.
+    * Mitigate zombie wind with face coverings or gas masks.
 
 1. ?
     * ?
