@@ -35,3 +35,6 @@ A heritage site operated by Historic Scotland on public funds, Balnabraid castle
 While a public salary is often generous, some in Campbeltown have wondered aloud how tour guides at the castle have been able to afford luxury cars.  Clearly, alternative career paths are available to those with large, stone cellars in remote rural locations.
 
 (spoiler: gun smugglin')
+
+# Rich Recluse
+Super-wealthy shut-in that is...shut in somewhere in Kintyre (location TBD) protected by his retinue of armed guards. Could be fun plot or RP opportunities here? Potential source of fancy toys like drones.
