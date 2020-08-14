@@ -21,6 +21,8 @@ UK guns, mostly 3CB stuff.
 Not much variation here, whatever's in service.  Due to heavy military presence.
 Crew weapons present.  Mostly mortars, HMGs etc.
 
+Gibbs note: If castle = gun smugglers, we have the opportunity to have non-UK guns if desired. Same thing if we do the super rich guy -- his guards (see: PMC) might have anything. These would be pretty location-dependent but worth mentioning.
+
 ## Vehicles
 Service vics, stop short of tanks to give other factions a chance.  Warrior IFV might even be too much except perhaps guarding the airport.
 
